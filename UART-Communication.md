@@ -20,11 +20,11 @@ The TX and RX lines are crossed, while a common ground is shared between both ad
 
 ### Connection Diagram
 
-![PL2303 USB Host Connection Diagram](https://github.com/user-attachments/assets/f64e084e-ccf6-4327-bad5-7579ffba6c25)
+<img src="https://github.com/user-attachments/assets/f64e084e-ccf6-4327-bad5-7579ffba6c25" width="800">
 
 ### Hardware Setup
 
-![PL2303 Physical Connection](https://github.com/user-attachments/assets/3e2e7e24-da37-417b-8936-681d8f3968b0)
+<img src="https://github.com/user-attachments/assets/3e2e7e24-da37-417b-8936-681d8f3968b0" width="700">
 
 ## YAT Configuration
 
@@ -34,14 +34,15 @@ Both terminals were configured with matching UART communication parameters and c
 
 ### Two-PC Setup
 
-![Two PC UART Setup 1](https://github.com/user-attachments/assets/5d8a4b4c-caf0-4f60-913f-12cd4a5a6e19)
-![Two PC UART Setup 2](https://github.com/user-attachments/assets/85201e57-75d9-465a-a49e-dea22ba4eb37)
+<img src="https://github.com/user-attachments/assets/5d8a4b4c-caf0-4f60-913f-12cd4a5a6e19" width="700">
+
+<img src="https://github.com/user-attachments/assets/85201e57-75d9-465a-a49e-dea22ba4eb37" width="700">
 
 ### YAT Communication
 
 Data was transmitted from one YAT terminal and successfully received on the other terminal.
 
-![YAT Communication](https://github.com/user-attachments/assets/a6d22f1b-ac20-4930-aa1c-da36606aee73)
+<img src="https://github.com/user-attachments/assets/a6d22f1b-ac20-4930-aa1c-da36606aee73" width="800">
 
 ## Result
 
