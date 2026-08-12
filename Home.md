@@ -28,7 +28,7 @@ Breadboard, Multimeter, Soldering Iron, Jumper Wires, Logic Analyzer, USB-to-UAR
 ### SPI Flash Memory
 SPI Flash programming, memory operations, and Logic Analyzer waveform analysis.
 
-→ [SPI Flash Memory](SPI-Flash-Memory py)
+→ [SPI Flash Memory py](SPI-Flash-Memory)
 
 ### UART Communication
 UART communication between two terminals using YAT.
