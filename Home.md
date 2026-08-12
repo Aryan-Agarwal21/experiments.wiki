@@ -5,7 +5,6 @@ This wiki documents hands-on experiments in **embedded systems, communication pr
 The experiments cover **I2C, SPI, UART, Python-based serial communication, and Logic Analyzer analysis**.
 
 ## Objectives
-
 * Understand **I2C, SPI, and UART** communication.
 * Interface with **I2C and SPI memory devices**.
 * Read and interpret device **datasheets and command sets**.
@@ -26,30 +25,25 @@ Breadboard, Multimeter, Soldering Iron, Jumper Wires, Logic Analyzer, USB-to-UAR
 
 ## Experiments
 
-### [SPI Flash Memory](https://chatgpt.com/c/SPI-Flash-Memory)
-
+### SPI Flash Memory
 SPI Flash programming, memory operations, and Logic Analyzer waveform analysis.
 
 → [SPI Flash Memory](SPI-Flash-Memory)
 
-### [UART Communication](https://chatgpt.com/c/UART-Communication)
-
+### UART Communication
 UART communication between two terminals using YAT.
 
 → [UART Communication](UART-Communication)
 
-### [Python UART Communication](https://chatgpt.com/c/Python-UART-Communication)
-
+### Python UART Communication
 Sending serial data from Python and receiving it through another UART terminal.
 
 → [Python UART Communication](Python-UART-Communication)
 
-### [I2C EEPROM](https://chatgpt.com/c/I2C-EEPROM)
-
+### I2C EEPROM
 I2C EEPROM read/write operations and protocol analysis.
 
 → [I2C EEPROM](I2C-EEPROM)
 
 ## Key Learning
-
 **SPI • I2C • UART • Python • Datasheets • Memory Commands • Logic Analyzer • Serial Communication • Hardware Debugging**
