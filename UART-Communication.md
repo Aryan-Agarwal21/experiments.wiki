@@ -36,7 +36,7 @@ Both terminals were configured with matching UART communication parameters and c
 
 <img src="https://github.com/user-attachments/assets/5d8a4b4c-caf0-4f60-913f-12cd4a5a6e19" width="700">
 
-<img src="https://github.com/user-attachments/assets/85201e57-75d9-465a-a49e-dea22ba4eb37" width="700">
+<img src="https://github.com/user-attachments/assets/7893bb52-eb51-4252-a3e6-1d6301c889d4" width="700">
 
 ### YAT Communication
 
@@ -59,6 +59,9 @@ The experiment verified:
 ## Screen Recording
 
 A screen recording of the UART communication test is included as supporting evidence.
+
+https://github.com/user-attachments/assets/c8b4230f-b892-4c49-bc3d-5db4d49c9bb4
+
 
 ## Conclusion
 
