@@ -20,15 +20,15 @@ Breadboard, Multimeter, Soldering Iron, Jumper Wires, Logic Analyzer, USB-to-UAR
 ## Experiments
 ### SPI Flash Memory
 SPI Flash programming using NeoProgrammer and a custom Python/CH341A driver, including a JEDEC/SFDP identification anomaly investigation and protocol-level Logic Analyzer analysis.
-→ [[SPI Flash Memory](https://claude.ai/chat/SPI-Flash-Memory)](SPI-Flash-Memory)
+→ [[SPI Flash Memory](SPI-Flash-Memory)]
 ### UART Communication
 UART communication between two terminals using YAT.
-→ [[UART Communication](https://claude.ai/chat/UART-Communication)](UART-Communication)
+→ [[UART Communication](UART-Communication)]
 ### Python UART Communication
 Sending serial data from Python and receiving it through another UART terminal.
-→ [[Python UART Communication](https://claude.ai/chat/Python-UART-Communication)](Python-UART-Communication)
+→ [[Python UART Communication](Python-UART-Communication)]
 ### I2C EEPROM
 I2C EEPROM read/write operations and protocol analysis.
-→ [[I2C EEPROM](https://claude.ai/chat/I2C-EEPROM)](I2C-EEPROM)
+→ [[I2C EEPROM](I2C-EEPROM)]
 ## Key Learning
 **SPI • I2C • UART • Python • ctypes • USB-SPI Programmers (CH341A) • Datasheets • JEDEC/SFDP Identification • Memory Commands • Logic Analyzer • Serial Communication • Hardware Debugging**
