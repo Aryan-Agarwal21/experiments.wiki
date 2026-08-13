@@ -16,6 +16,7 @@ Phase 3 — Python read / erase / program / verify driver
 
 - [ch341_flash.py](https://github.com/user-attachments/files/30993410/ch341_flash.py) — the Phase 3 read/erase/program/verify driver
 - [LA waveform CSV export.csv](https://github.com/user-attachments/files/30993407/LA.waveform.CSV.export.csv) — raw Logic Analyser capture data from the Phase 3 Python session
+- [spi erase write verify.sal](https://github.com/Aryan-Agarwal21/experiments/raw/f95a008841145279135f4183eae404b03fe47dee/spi%20erase%20write%20verify.sal) — the original Logic 2 capture session, open in [Saleae Logic 2](https://www.saleae.com/downloads/) to step through every decoded transaction directly
 
 ---
 
@@ -233,7 +234,9 @@ CH341                          SPIFlash
 
 This is a separate capture from Phase 1's, with its own probe layout: **D0 = SPI-MOSI, D1 = SPI-MISO, D4 = SPI-Clock**. It shows a `0x03` READ (command + 3-byte address on MOSI, data returned on MISO) followed by a `0x05` READ STATUS poll. Gaps between bursts correspond to internal erase/program time while the driver polls the status register for the BUSY bit to clear.
 
-Raw capture data: [LA waveform CSV export.csv](https://github.com/user-attachments/files/30993407/LA.waveform.CSV.export.csv)
+Raw capture data:
+- [LA waveform CSV export.csv](https://github.com/user-attachments/files/30993407/LA.waveform.CSV.export.csv)
+- [spi erase write verify.sal](https://github.com/Aryan-Agarwal21/experiments/raw/f95a008841145279135f4183eae404b03fe47dee/spi%20erase%20write%20verify.sal) — open in Logic 2 for the full decoded session
 
 ### Test Run
 
